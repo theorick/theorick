@@ -291,7 +291,7 @@ I also create technical content around:
 
 ### LinkedIn
 
-**1,400,000+ impressions**
+**2,000,000+ impressions**
 
 My goal isn't simply to collect followers.
 
